@@ -1,0 +1,90 @@
+.workout-detail {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.workout-detail h2 {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  color: #222;
+  text-align: center;
+}
+
+.workout-detail p {
+  font-size: 1rem;
+  margin: 0.5rem 0;
+  line-height: 1.4;
+}
+
+.workout-detail strong {
+  color: #111;
+}
+
+.workout-detail h3 {
+  margin-top: 2rem;
+  font-size: 1.4rem;
+  color: #444;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.workout-detail pre {
+  background: #f9f9f9;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  overflow-x: auto;
+  margin-top: 1rem;
+  white-space: pre-wrap; /* ensures wrapping */
+  word-wrap: break-word; /* avoids overflow */
+}
+
+.back-button {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  color: #333;
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.back-button:hover {
+  background: #e4e4e4;
+}
+
+/* Status Messages */
+.status-message {
+  text-align: center;
+  margin: 3rem auto;
+  padding: 1.5rem 2rem;
+  max-width: 500px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #374151;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Specific styles for loading and error states */
+.status-message.loading {
+  border-left: 6px solid #3b82f6; /* blue accent */
+  color: #1e40af;
+}
+
+.status-message.error {
+  border-left: 6px solid #ef4444; /* red accent */
+  color: #991b1b;
+}
+
+
